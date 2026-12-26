@@ -1,0 +1,28 @@
+name: Bug report / Relatar problema
+description: Something does not work / Algo não funciona
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: What you did, what you expected and what the app showed. / O que você fez, o que esperava e o que o app mostrou.
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: App version / Versão do app
+      placeholder: "1.12.0"
+    validations: { required: true }
+  - type: input
+    id: pc
+    attributes:
+      label: Graphics card, CPU and Windows version / Placa de vídeo, processador e versão do Windows
+      placeholder: "RTX 4070, Ryzen 7 9800X3D, Windows 11 26H2"
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes:
+      label: log.txt
+      description: From the test's folder in Documents\CS2 Latency Bench. / Da pasta do teste em Documentos\CS2 Latency Bench.
+      render: text

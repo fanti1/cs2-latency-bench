@@ -1,0 +1,19 @@
+Copyright (c) 2026 fanti1. All rights reserved.
+
+CS2 Latency Bench, including its source code, scripts, images and
+documentation, is proprietary. No permission is granted to use, copy, modify,
+publish, distribute, sublicense or sell it, in whole or in part, without the
+prior written consent of the copyright holder.
+
+As an exception, anyone may download the compiled application from its official
+releases (https://github.com/fanti1/cs2-latency-bench/releases) and run it, free
+of charge, on their own computers. It may not be redistributed or modified.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Third-party components keep their own licenses: see THIRD-PARTY-NOTICES.txt.

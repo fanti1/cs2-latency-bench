@@ -1,0 +1,10 @@
+name: Idea / Sugestão
+description: A new test or an improvement / Um teste novo ou uma melhoria
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like? / O que você gostaria?
+      description: For a new setting to test, link any measurement showing it matters. / Para uma configuração nova, mande alguma medição que mostre que ela importa.
+    validations: { required: true }
