@@ -4,6 +4,12 @@
 
 Versions follow [Semantic Versioning](https://semver.org).
 
+## 1.12.1 - 2026-12-26
+
+### Fixed
+- Network adapter: one button fixes every setting and the adapter restarts only once, instead of once per setting.
+- The network adapter card could disappear right after a change, while the connection was still coming back.
+
 ## 1.12.0 - 2026-12-25
 
 First version published on GitHub.

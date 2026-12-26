@@ -4,6 +4,12 @@
 
 As versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## 1.12.1 - 26/12/2026
+
+### Corrigido
+- Placa de rede: um botão corrige todos os ajustes e a placa reinicia uma vez só, em vez de uma vez por ajuste.
+- O cartão da placa de rede podia sumir logo depois da mudança, enquanto a conexão ainda voltava.
+
 ## 1.12.0 - 25/12/2026
 
 Primeira versão publicada no GitHub.

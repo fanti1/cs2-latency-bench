@@ -4,7 +4,7 @@
 
 <br><br>
 
-[![Release](https://img.shields.io/badge/release-v1.12.0-f4a51c?style=for-the-badge)](https://github.com/fanti1/cs2-latency-bench/releases/latest)
+[![Release](https://img.shields.io/badge/release-v1.12.1-f4a51c?style=for-the-badge)](https://github.com/fanti1/cs2-latency-bench/releases/latest)
 
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10_|_11-0078D4?style=flat-square)
 ![NVIDIA](https://img.shields.io/badge/NVIDIA-supported-76B900?style=flat-square&logo=nvidia&logoColor=white)
